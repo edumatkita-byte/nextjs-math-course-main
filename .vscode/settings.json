@@ -1,0 +1,58 @@
+{
+  "js/ts.preferences.importModuleSpecifier": "non-relative",
+  "tailwindCSS.lint.suggestCanonicalClasses": "ignore",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports.biome": "explicit",
+    "source.fixAll.biome": "explicit"
+  },
+  "material-icon-theme.folders.customClones": [
+    {
+      "name": "cms",
+      "base": "content",
+      "color": "gray-700",
+      "folderNames": ["cms"]
+    },
+    {
+      "name": "collections",
+      "base": "class",
+      "color": "red-800",
+      "folderNames": ["collections"]
+    },
+    {
+      "name": "access",
+      "base": "admin",
+      "color": "red-600",
+      "folderNames": ["cms/access"]
+    },
+    {
+      "name": "fields",
+      "base": "include",
+      "color": "blue-400",
+      "folderNames": ["cms/fields"]
+    },
+    {
+      "name": "stripe",
+      "base": "folder",
+      "color": "#5167FC",
+      "folderNames": ["stripe"]
+    },
+    {
+      "name": "mux",
+      "base": "video",
+      "color": "#F84EB4",
+      "folderNames": ["mux"]
+    },
+    {
+      "name": "katex",
+      "base": "functions",
+      "color": "#329894",
+      "folderNames": ["katex"]
+    },
+    {
+      "name": "desmos",
+      "base": "views",
+      "color": "#1E7840",
+      "folderNames": ["desmos"]
+    }
+  ]
+}
