@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # nextjs-math-course-main
 web kursus
 =======
@@ -227,3 +228,6 @@ Illustrations used in this project are from [Storyset](https://storyset.com/), m
 
 **Made with ❤️ by [maciekt07](https://github.com/maciekt07), licensed under [MIT](/LICENSE)**
 >>>>>>> 9bc97e5 (Upload full project)
+=======
+# nextjs-math-course-main
+>>>>>>> f8473914beb3328ab6f52c174b7b953970825757
